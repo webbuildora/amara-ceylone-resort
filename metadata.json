@@ -1,0 +1,6 @@
+{
+  "name": "Amara Ceylon - Luxury Resort & Booking",
+  "description": "An elegant, cinematic booking experience for Amara Ceylon, a luxury boutique hotel in Sri Lanka, featuring premium visual galleries, customizable room booking pipelines, and bespoke hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
